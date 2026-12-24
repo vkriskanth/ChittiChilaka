@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Songs, lyrics and scores stay on this laptop (copyrighted audio)
+data/
