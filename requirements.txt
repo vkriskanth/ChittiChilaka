@@ -1,0 +1,11 @@
+# PyTorch with CUDA is installed first by setup.bat (see there).
+demucs
+soundfile
+numpy
+yt-dlp[default]
+deno                 # JavaScript runtime yt-dlp needs for YouTube
+static-ffmpeg        # ffmpeg/ffprobe kept inside the virtual environment
+streamlit
+requests
+indic-transliteration
+pytest
