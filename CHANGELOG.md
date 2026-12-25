@@ -64,3 +64,13 @@ The starting point was an empty repository.
   player, so no custom player is needed here
 - Check: played a 2-team mock game through the screen; scores were 10 + 5 as expected
 - Next: Step 9, lyrics
+
+## Step 9: Lyrics
+- Added: `chitti/lyrics.py`, `chitti/players.py`, `components/tap.js`,
+  `components/player.css`, `tests/test_lyrics.py`, a Lyrics tab in Song Library
+- Does: search LRCLIB, paste and edit, tap the space bar to time each line,
+  show Telugu and Hindi in English letters
+- Check: search returned 12 results for Samajavaragamana and 19 for Kesariya,
+  none for Butta Bomma (paste those); tap timer saved 4 timed lines in Edge
+- Fixed: the Hindi nasal mark appeared as "~" in English letters
+- Next: Step 10, karaoke screen

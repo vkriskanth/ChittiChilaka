@@ -1,0 +1,25 @@
+audio { width: 100%; }
+button {
+  padding: 0.45rem 0.9rem; border-radius: 0.5rem; cursor: pointer;
+  border: 1px solid #8886; background: #8882; color: inherit; font: inherit;
+}
+button:disabled { opacity: 0.4; cursor: default; }
+.bar { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-top: 0.75rem; }
+
+.karaoke, .tap { font-family: "Nirmala UI", "Noto Sans Telugu", sans-serif; }
+.karaoke {
+  background: #14122b; color: #fff; border-radius: 1rem; padding: 1.25rem;
+  display: flex; flex-direction: column; justify-content: center;
+}
+.stage { text-align: center; min-height: 19rem; display: flex; flex-direction: column;
+  justify-content: center; gap: 1.1rem; }
+.line { font-size: 1.5rem; line-height: 1.5; opacity: 0.45; min-height: 1.5em; }
+.line.current { font-size: 2.6rem; font-weight: 700; color: #ffd54a; opacity: 1; }
+.karaoke:fullscreen { border-radius: 0; padding: 3rem; }
+.karaoke:fullscreen .stage { flex: 1; }
+.karaoke:fullscreen .line { font-size: 2.6rem; }
+.karaoke:fullscreen .line.current { font-size: 4.5rem; }
+
+.tap .now { font-size: 1.6rem; font-weight: 700; margin: 0.75rem 0; }
+.tap .next { opacity: 0.7; }
+.tap-button { font-size: 1.3rem; padding: 0.8rem 2.5rem; background: #ffd54a; color: #14122b; }
