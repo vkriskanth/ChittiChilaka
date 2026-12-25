@@ -29,7 +29,7 @@ if not songs:
     st.info("No songs yet. Paste some links above.")
     st.stop()
 
-st.subheader(f"{len(songs)} songs")
+st.subheader(f"Songs in the library: {len(songs)}")
 song_id = st.selectbox("Choose a song", list(songs),
                        format_func=lambda i: f"{songs[i].title}  ({songs[i].language})")
 song = songs[song_id]

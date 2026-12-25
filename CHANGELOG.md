@@ -82,3 +82,10 @@ The starting point was an empty repository.
 - Check: in Edge the right line showed at each point and a saved +1.0 s shift
   was written to the song
 - Next: Step 11, polish and README
+
+## Step 11: Polish and README
+- Added: `README.md`, `.streamlit/config.toml`
+- Does: named menu with a home page, no first-run email question, clearer counts
+- Check: every page opened in Edge with no errors; 15 tests pass; test song removed
+- Not yet checked: a Telugu song from your own links, how the clips and
+  instrumentals sound, and a rehearsal on the TV or speakers you will use

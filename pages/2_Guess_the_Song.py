@@ -32,7 +32,7 @@ if game is None:
     ready = [s for s in library.all_songs() if s.ready]
     languages = st.multiselect("Songs from", library.LANGUAGES, default=library.LANGUAGES)
     pool = [s.id for s in ready if s.language in languages]
-    st.caption(f"{len(pool)} songs available")
+    st.caption(f"Songs available: {len(pool)}")
 
     count = st.number_input("Number of teams", 2, 8, 2)
     columns = st.columns(2)
