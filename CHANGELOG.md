@@ -23,3 +23,12 @@ The starting point was an empty repository.
 - Problem found: the first try got "403 Forbidden" and the next one worked, so
   downloads now retry up to 3 times
 - Next: Step 4, vocal separation
+
+## Step 4: Vocal separation
+- Added: `chitti/separate.py`
+- Does: splits a song into `vocals.mp3` and `instrumental.mp3` with Demucs
+- Why: the game and karaoke both need the music without the singer
+- Check: 208 s song split on the GPU in 21 s (including first model download);
+  all three files are 208 s long. Listening quality still needs your ears.
+- Note: the model is stored in `data/models`
+- Next: Step 5, library storage
