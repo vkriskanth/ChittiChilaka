@@ -74,3 +74,11 @@ The starting point was an empty repository.
   none for Butta Bomma (paste those); tap timer saved 4 timed lines in Edge
 - Fixed: the Hindi nasal mark appeared as "~" in English letters
 - Next: Step 10, karaoke screen
+
+## Step 10: Karaoke screen
+- Added: `pages/3_Karaoke.py`, `components/karaoke.js`
+- Does: highlights the current line over the instrumental, countdown before the
+  first line, English-letters switch, full screen, shift and save lyric timing
+- Check: in Edge the right line showed at each point and a saved +1.0 s shift
+  was written to the song
+- Next: Step 11, polish and README
