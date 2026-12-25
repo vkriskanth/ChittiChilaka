@@ -47,3 +47,10 @@ The starting point was an empty repository.
 - Check: added the NCS test track through the screen with no errors
 - Also: hid the download progress noise in the terminal
 - Next: Step 7, game rules
+
+## Step 7: Game rules
+- Added: `chitti/game.py`, `tests/test_game.py`
+- Does: equal turns per team, no repeated songs, 10 points on your own turn and
+  5 for a steal, random clip position, scores saved to `data/game.json`
+- Check: 9 game tests pass
+- Next: Step 8, Guess the Song screen
