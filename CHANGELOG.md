@@ -15,3 +15,11 @@ The starting point was an empty repository.
 - Check: ran `setup.bat`; PyTorch 2.11 sees the RTX 5070; home page loads without errors
 - Note: from PowerShell run it as `.\setup.bat`
 - Next: Step 3, YouTube download
+
+## Step 3: YouTube download
+- Added: `chitti/media.py` (ffmpeg helpers), `chitti/download.py`
+- Does: turns a video link into `original.mp3`, with title and length
+- Check: downloaded a copyright-free NCS track (208 s, 5 MB MP3)
+- Problem found: the first try got "403 Forbidden" and the next one worked, so
+  downloads now retry up to 3 times
+- Next: Step 4, vocal separation
