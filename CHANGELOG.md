@@ -54,3 +54,13 @@ The starting point was an empty repository.
   5 for a steal, random clip position, scores saved to `data/game.json`
 - Check: 9 game tests pass
 - Next: Step 8, Guess the Song screen
+
+## Step 8: Guess the Song screen
+- Added: `pages/2_Guess_the_Song.py`
+- Does: team setup, instrumental clip, one button per team, answer reveal with
+  the original singing, scoreboard, score correction, winner screen. A browser
+  refresh keeps the scores.
+- Changed from plan: clips are cut with ffmpeg and played with Streamlit's own
+  player, so no custom player is needed here
+- Check: played a 2-team mock game through the screen; scores were 10 + 5 as expected
+- Next: Step 9, lyrics
