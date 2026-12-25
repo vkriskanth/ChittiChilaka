@@ -32,3 +32,10 @@ The starting point was an empty repository.
   all three files are 208 s long. Listening quality still needs your ears.
 - Note: the model is stored in `data/models`
 - Next: Step 5, library storage
+
+## Step 5: Song library storage
+- Added: `chitti/library.py`, `tests/test_library.py`
+- Does: one folder per song with `song.json`; guesses song and movie names from
+  the YouTube title; runs download, split and save in one call
+- Check: tests for save, load, delete and name guessing pass
+- Next: Step 6, Song Library screen
