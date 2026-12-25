@@ -39,3 +39,11 @@ The starting point was an empty repository.
   the YouTube title; runs download, split and save in one call
 - Check: tests for save, load, delete and name guessing pass
 - Next: Step 6, Song Library screen
+
+## Step 6: Song Library screen
+- Added: `pages/1_Song_Library.py`
+- Does: paste links, prepare songs, preview instrumental and original, edit
+  title, movie and language, delete
+- Check: added the NCS test track through the screen with no errors
+- Also: hid the download progress noise in the terminal
+- Next: Step 7, game rules

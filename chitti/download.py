@@ -16,7 +16,8 @@ def _deno_path() -> str | None:
 
 
 def _options(**extra) -> dict:
-    options = {"noplaylist": True, "quiet": True, "no_warnings": True, **extra}
+    options = {"noplaylist": True, "quiet": True, "noprogress": True,
+               "no_warnings": True, **extra}
     deno = _deno_path()
     if deno:
         options["js_runtimes"] = {"deno": {"path": deno}}
